@@ -1,8 +1,4 @@
-requests
 pandas
-time
 numpy
-Scikit-Learn
-pickle
-os
-warnings
+requests
+scikit-learn
